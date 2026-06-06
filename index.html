@@ -1,0 +1,517 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  
+  <!-- SEO Meta Tags -->
+  <title>Kodikura Pappuchaaru - Authentic Andhra Cuisine | Vijayawada</title>
+  <meta name="description" content="Savor the authentic flavors of Andhra Pradesh at Kodikura Pappuchaaru in Tadepalle, Vijayawada. Try our signature Kodikura Pappuchaaru Combo, traditional Thalis, spicy Natukodi, and fresh Godari seafood.">
+  <meta name="keywords" content="Kodikura Pappuchaaru, Andhra Restaurant, Vijayawada Restaurants, Tadepalle Food, Andhra Meals, Chicken Curry, Pappu Charu, Ragi Mudha, Natukodi, Indian Food">
+  <meta name="author" content="Kodikura Pappuchaaru">
+  
+  <!-- Open Graph / Facebook -->
+  <meta property="og:type" content="website">
+  <meta property="og:title" content="Kodikura Pappuchaaru - Authentic Andhra Cuisine">
+  <meta property="og:description" content="Experience the rich heritage of Andhra flavors. Home of the legendary Kodikura Pappuchaaru combo. Dine-in and takeaway at Tadepalle, Vijayawada.">
+  <meta property="og:image" content="assets/hero_background.png">
+  
+  <!-- Google Fonts -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;500;600;700&family=Playfair+Display:ital,wght@0,400;0,600;0,700;1,400&display=swap" rel="stylesheet">
+  
+  <!-- Lucide Icons (CDN for micro-icon elements) -->
+  <script src="https://unpkg.com/lucide@latest"></script>
+  
+  <!-- Custom CSS -->
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body class="dark-theme">
+
+  <!-- Header Section -->
+  <header id="main-header" class="site-header">
+    <div class="container header-container">
+      <a href="#" class="logo" id="header-logo">
+        <span class="logo-accent">Kodikura</span>
+        <span class="logo-sub">Pappuchaaru</span>
+      </a>
+      
+      <nav class="main-nav" id="navigation-menu">
+        <ul class="nav-list">
+          <li><a href="#about" class="nav-link">Our Story</a></li>
+          <li><a href="#menu" class="nav-link">Menu</a></li>
+          <li><a href="#specials" class="nav-link">Specials</a></li>
+          <li><a href="#reservations" class="nav-link">Book a Table</a></li>
+          <li><a href="#contact" class="nav-link">Location & Hours</a></li>
+        </ul>
+      </nav>
+      
+      <div class="header-actions">
+        <button id="view-plate-btn" class="plate-action-btn" aria-label="View virtual plate">
+          <i data-lucide="cooking-pot"></i>
+          <span class="btn-text">My Plate</span>
+          <span id="plate-count-badge" class="badge">0</span>
+        </button>
+        
+        <a href="#reservations" class="cta-btn reserve-now-btn" id="header-reserve-btn">Reserve</a>
+        
+        <button class="mobile-menu-toggle" id="mobile-menu-toggle-btn" aria-label="Toggle Navigation">
+          <i data-lucide="menu"></i>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <!-- Mobile Drawer Menu -->
+  <div class="mobile-drawer" id="mobile-drawer-menu">
+    <div class="drawer-header">
+      <a href="#" class="logo">
+        <span class="logo-accent">Kodikura</span>
+        <span class="logo-sub">Pappuchaaru</span>
+      </a>
+      <button class="drawer-close" id="mobile-drawer-close-btn" aria-label="Close Navigation">
+        <i data-lucide="x"></i>
+      </button>
+    </div>
+    <ul class="drawer-nav-list">
+      <li><a href="#about" class="drawer-link" id="drawer-link-about">Our Story</a></li>
+      <li><a href="#menu" class="drawer-link" id="drawer-link-menu">Menu</a></li>
+      <li><a href="#specials" class="drawer-link" id="drawer-link-specials">Specials</a></li>
+      <li><a href="#reservations" class="drawer-link" id="drawer-link-reservations">Book a Table</a></li>
+      <li><a href="#contact" class="drawer-link" id="drawer-link-contact">Location & Hours</a></li>
+    </ul>
+    <div class="drawer-footer">
+      <a href="tel:09542364236" class="drawer-contact-link">
+        <i data-lucide="phone"></i> 09542364236
+      </a>
+    </div>
+  </div>
+
+  <main>
+    <!-- Hero Section -->
+    <section id="hero" class="hero-section">
+      <div class="hero-bg-overlay"></div>
+      <div class="container hero-container">
+        <div class="hero-content">
+          <div class="hero-badge fade-in">
+            <span class="pulse-icon"></span>
+            <span id="live-status-header">Checking status...</span>
+          </div>
+          <h1 class="hero-title fade-in">
+            Spicy. Comforting.<br>
+            <span class="text-highlight">Authentic Andhra.</span>
+          </h1>
+          <p class="hero-subtitle fade-in">
+            Experience the culinary magic of Vijayawada. Indulge in our signature combo: tender country-style chicken curry served alongside piping-hot, tangy pappu charu and ghee-laden rice.
+          </p>
+          <div class="hero-actions fade-in">
+            <a href="#menu" class="btn btn-primary" id="hero-menu-cta">
+              <i data-lucide="menu-square"></i> Explore Menu
+            </a>
+            <a href="#reservations" class="btn btn-secondary" id="hero-reserve-cta">
+              Book a Table
+            </a>
+          </div>
+          
+          <div class="hero-features fade-in">
+            <div class="hero-feature-item">
+              <i data-lucide="flame"></i>
+              <span>Authentic Spices</span>
+            </div>
+            <div class="hero-feature-item">
+              <i data-lucide="heart"></i>
+              <span>Homestyle Recipes</span>
+            </div>
+            <div class="hero-feature-item">
+              <i data-lucide="sparkles"></i>
+              <span>Fresh Ingredients</span>
+            </div>
+          </div>
+        </div>
+      </div>
+      <div class="scroll-indicator">
+        <span class="mouse-icon">
+          <span class="wheel"></span>
+        </span>
+        <span class="scroll-text">Scroll to explore</span>
+      </div>
+    </section>
+
+    <!-- About Section -->
+    <section id="about" class="about-section">
+      <div class="container">
+        <div class="about-grid">
+          <div class="about-image-container">
+            <div class="img-glow-effect"></div>
+            <img src="assets/restaurant_interior.png" alt="Kodikura Pappuchaaru Restaurant Interior" class="about-img" id="interior-img">
+            <div class="experience-badge">
+              <span class="exp-number">100%</span>
+              <span class="exp-text">Andhra Flavors</span>
+            </div>
+          </div>
+          
+          <div class="about-text-content">
+            <div class="section-tag">Our Heritage</div>
+            <h2 class="section-title">The Perfect Culinary Marriage</h2>
+            <p class="about-paragraph">
+              In Telugu households, dinner is more than just food; it is an emotion. Nothing encapsulates this comfort better than the legendary combination of <strong>Kodikura</strong> (rich, aromatic country chicken curry) and <strong>Pappuchaaru</strong> (tangy, slow-simmered lentil soup).
+            </p>
+            <p class="about-paragraph">
+              At <em>Kodikura Pappuchaaru Restaurant</em>, we have elevated this comforting Sunday ritual into an art form. Every dish is crafted using hand-pounded spices, cold-pressed oils, and traditional recipes passed down through generations in the Krishna and Guntur delta regions.
+            </p>
+            
+            <div class="highlights-grid">
+              <div class="highlight-card">
+                <div class="card-icon"><i data-lucide="award"></i></div>
+                <h3>Heritage Taste</h3>
+                <p>Authentic recipes keeping regional culinary legacies alive.</p>
+              </div>
+              <div class="highlight-card">
+                <div class="card-icon"><i data-lucide="chef-hat"></i></div>
+                <h3>Master Chefs</h3>
+                <p>Local culinary experts specializing in traditional Andhra cooking.</p>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Today's Specials Section -->
+    <section id="specials" class="specials-section">
+      <div class="container">
+        <div class="section-header">
+          <div>
+            <span class="section-tag">Chef's Recommendations</span>
+            <h2 class="section-title">Today's Specials</h2>
+          </div>
+          <div class="carousel-nav">
+            <button id="prev-special-btn" class="carousel-btn" aria-label="Previous special"><i data-lucide="chevron-left"></i></button>
+            <button id="next-special-btn" class="carousel-btn" aria-label="Next special"><i data-lucide="chevron-right"></i></button>
+          </div>
+        </div>
+        
+        <div class="specials-carousel-container">
+          <div class="specials-track" id="specials-carousel-track">
+            <!-- Dynamic Specials Cards will be loaded here by JavaScript -->
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Menu Section -->
+    <section id="menu" class="menu-section">
+      <div class="container">
+        <div class="section-header text-center">
+          <span class="section-tag">Traditional & Modern Plates</span>
+          <h2 class="section-title">Explore Our Full Menu</h2>
+          <p class="section-subtitle">Filter through our authentic selection of thalis, spicy curries, and signature seafood dishes.</p>
+        </div>
+
+        <!-- Menu Filter and Search Controls -->
+        <div class="menu-controls">
+          <div class="search-box-container">
+            <i data-lucide="search" class="search-icon"></i>
+            <input type="text" id="menu-search-input" placeholder="Search menu (e.g. Pappuchaaru, Natukodi, Mutton...)" aria-label="Search menu items">
+            <button id="clear-search-btn" class="clear-search-btn" aria-label="Clear search"><i data-lucide="x"></i></button>
+          </div>
+
+          <div class="menu-tabs-wrapper">
+            <div class="menu-tabs" id="menu-category-tabs">
+              <!-- Dynamically populated by JS -->
+            </div>
+          </div>
+        </div>
+
+        <!-- Menu Grid -->
+        <div class="menu-grid" id="menu-items-grid">
+          <!-- Dynamically populated by JS -->
+        </div>
+        
+        <div id="no-menu-results" class="no-results-msg hidden">
+          <i data-lucide="frown"></i>
+          <h3>No dishes match your search</h3>
+          <p>Try searching for another keyword or selecting a different category.</p>
+        </div>
+      </div>
+    </section>
+
+    <!-- Reservation & Table Booking Section -->
+    <section id="reservations" class="reservation-section">
+      <div class="container">
+        <div class="reservation-card-wrapper">
+          <div class="reservation-info-panel">
+            <span class="section-tag light">Dine With Us</span>
+            <h2 class="reservation-title">Book A Dining Table</h2>
+            <p class="reservation-desc">
+              Due to limited seating and our short operating hours (12:00 PM – 4:30 PM), we highly recommend securing your table in advance.
+            </p>
+            
+            <div class="status-indicator-box" id="restaurant-status-card">
+              <div class="status-top">
+                <span class="status-dot" id="live-status-dot"></span>
+                <h4 id="live-status-title">Checking opening hours...</h4>
+              </div>
+              <p id="live-status-desc">Please wait, checking if we are open.</p>
+            </div>
+            
+            <div class="info-contact-list">
+              <div class="info-contact-item">
+                <i data-lucide="clock"></i>
+                <div>
+                  <strong>Opening Hours</strong>
+                  <span>Everyday: 12:00 PM – 4:30 PM</span>
+                </div>
+              </div>
+              
+              <div class="info-contact-item">
+                <i data-lucide="phone-call"></i>
+                <div>
+                  <strong>Phone Booking</strong>
+                  <span><a href="tel:09542364236" class="phone-link">09542364236</a></span>
+                </div>
+              </div>
+            </div>
+          </div>
+          
+          <div class="reservation-form-panel">
+            <form id="table-reservation-form" class="reservation-form" novalidate>
+              <h3 class="form-title">Reservation Details</h3>
+              
+              <div class="form-group">
+                <label for="res-name">Full Name</label>
+                <div class="input-wrapper">
+                  <i data-lucide="user"></i>
+                  <input type="text" id="res-name" name="name" placeholder="Your Name" required>
+                </div>
+                <span class="error-msg" id="err-name">Please enter your name</span>
+              </div>
+              
+              <div class="form-row">
+                <div class="form-group">
+                  <label for="res-phone">Phone Number</label>
+                  <div class="input-wrapper">
+                    <i data-lucide="phone"></i>
+                    <input type="tel" id="res-phone" name="phone" placeholder="10-digit number" pattern="[0-9]{10}" required>
+                  </div>
+                  <span class="error-msg" id="err-phone">Please enter a valid 10-digit phone number</span>
+                </div>
+                
+                <div class="form-group">
+                  <label for="res-guests">Guests</label>
+                  <div class="input-wrapper">
+                    <i data-lucide="users"></i>
+                    <select id="res-guests" name="guests" required>
+                      <option value="" disabled selected>Select Guests</option>
+                      <option value="1">1 Person</option>
+                      <option value="2">2 People</option>
+                      <option value="3">3 People</option>
+                      <option value="4">4 People</option>
+                      <option value="5">5 People</option>
+                      <option value="6">6+ People</option>
+                    </select>
+                  </div>
+                  <span class="error-msg" id="err-guests">Please select number of guests</span>
+                </div>
+              </div>
+              
+              <div class="form-row">
+                <div class="form-group">
+                  <label for="res-date">Date</label>
+                  <div class="input-wrapper">
+                    <i data-lucide="calendar"></i>
+                    <input type="date" id="res-date" name="date" required>
+                  </div>
+                  <span class="error-msg" id="err-date">Please pick a date</span>
+                </div>
+                
+                <div class="form-group">
+                  <label for="res-time">Time Slot</label>
+                  <div class="input-wrapper">
+                    <i data-lucide="clock"></i>
+                    <select id="res-time" name="time" required>
+                      <option value="" disabled selected>Select Time</option>
+                      <option value="12:00">12:00 PM</option>
+                      <option value="12:30">12:30 PM</option>
+                      <option value="01:00">01:00 PM</option>
+                      <option value="01:30">01:30 PM</option>
+                      <option value="02:00">02:00 PM</option>
+                      <option value="02:30">02:30 PM</option>
+                      <option value="03:00">03:00 PM</option>
+                      <option value="03:30">03:30 PM</option>
+                      <option value="04:00">04:00 PM</option>
+                    </select>
+                  </div>
+                  <span class="error-msg" id="err-time">Please select a dining time</span>
+                </div>
+              </div>
+              
+              <button type="submit" class="btn btn-primary btn-block" id="submit-res-btn">
+                <span>Confirm Booking</span>
+                <i data-lucide="arrow-right"></i>
+              </button>
+            </form>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Location / Contact Section -->
+    <section id="contact" class="contact-section">
+      <div class="container">
+        <div class="contact-grid">
+          <div class="contact-details">
+            <span class="section-tag">Reach Us</span>
+            <h2 class="section-title">Visit Our Restaurant</h2>
+            <p class="contact-intro">
+              We are conveniently located along the NH 16 Service Road in Tadepalle, making us the perfect stop for travelers, families, and food lovers in the Vijayawada-Guntur region.
+            </p>
+            
+            <div class="contact-card-list">
+              <div class="contact-detail-card">
+                <i data-lucide="map-pin"></i>
+                <div class="card-text">
+                  <h3>Location Address</h3>
+                  <p>NH 16 Service Rd, beside D-Mart, Tadepalle, Vijayawada, Tadepalle, Andhra Pradesh 522501</p>
+                </div>
+              </div>
+              
+              <div class="contact-detail-card">
+                <i data-lucide="phone"></i>
+                <div class="card-text">
+                  <h3>Direct Contact</h3>
+                  <p><a href="tel:09542364236">09542364236</a></p>
+                </div>
+              </div>
+              
+              <div class="contact-detail-card">
+                <i data-lucide="mail"></i>
+                <div class="card-text">
+                  <h3>General Inquiry</h3>
+                  <p>hello@kodikurapappuchaaru.com</p>
+                </div>
+              </div>
+            </div>
+            
+            <div class="direction-actions">
+              <a href="https://www.google.com/maps?sca_esv=67cc4e56687b04c3&output=search&q=Kodikura+Pappuchaaru&source=lnms&fbs=ADc_l-aN0CWEZBOHjofHoaMMDiKpaEWjvZ2Py1XXV8d8KvlI3jljrY5CkLlk8Dq3IvwBz-S-fac5VpaUJQrvk4_-zpSlRztsnH-rFMSvyAP-gWXr7hB98_-L1ECHF3KBtzIx-QMYXP7HyIlhT9lMPy9zTvVKWr_Lht0IXDAz8sG-GtYXRdMyhgRLlnJCpYvgSNMkqsi9nfwktElGJRSI5xysGEhxG23rgA&entry=mc&ved=1t:200715&ictx=111" target="_blank" rel="noopener" class="btn btn-primary" id="open-maps-btn">
+                <i data-lucide="navigation"></i> Get Google Directions
+              </a>
+            </div>
+          </div>
+          
+          <div class="map-container">
+            <div class="map-placeholder">
+              <div class="map-glow"></div>
+              <i data-lucide="map" class="map-icon"></i>
+              <h3>Interactive Map</h3>
+              <p>Click below to open our exact location in Google Maps.</p>
+              <a href="https://www.google.com/maps?sca_esv=67cc4e56687b04c3&output=search&q=Kodikura+Pappuchaaru&source=lnms&fbs=ADc_l-aN0CWEZBOHjofHoaMMDiKpaEWjvZ2Py1XXV8d8KvlI3jljrY5CkLlk8Dq3IvwBz-S-fac5VpaUJQrvk4_-zpSlRztsnH-rFMSvyAP-gWXr7hB98_-L1ECHF3KBtzIx-QMYXP7HyIlhT9lMPy9zTvVKWr_Lht0IXDAz8sG-GtYXRdMyhgRLlnJCpYvgSNMkqsi9nfwktElGJRSI5xysGEhxG23rgA&entry=mc&ved=1t:200715&ictx=111" target="_blank" rel="noopener" class="btn btn-secondary" id="map-click-overlay">
+                Open Google Maps
+              </a>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- Side Panel: Virtual Plate (Cart) -->
+  <div class="plate-sidebar" id="plate-sidebar-panel">
+    <div class="plate-sidebar-header">
+      <h3>
+        <i data-lucide="cooking-pot"></i> My Plate Builder
+      </h3>
+      <button id="close-plate-sidebar" class="close-sidebar-btn" aria-label="Close sidebar">
+        <i data-lucide="x"></i>
+      </button>
+    </div>
+    
+    <div class="plate-items-container" id="plate-items-list">
+      <!-- Dynamically populated by JS -->
+    </div>
+    
+    <div class="plate-summary-footer">
+      <div class="summary-row">
+        <span>Total Price:</span>
+        <span class="summary-price" id="plate-total-price">₹0</span>
+      </div>
+      <p class="plate-note">Assemble your ideal Andhra combo meal directly on your plate.</p>
+      
+      <button class="btn btn-primary btn-block" id="simulate-order-btn">
+        <i data-lucide="message-square"></i> Send Order via WhatsApp
+      </button>
+      
+      <button class="btn btn-clear btn-block" id="clear-plate-btn">
+        Clear Plate
+      </button>
+    </div>
+  </div>
+  
+  <div class="sidebar-overlay" id="sidebar-backdrop"></div>
+
+  <!-- Reservation Confirmation Modal -->
+  <div class="modal-backdrop" id="reservation-modal">
+    <div class="modal-card">
+      <div class="modal-icon-header">
+        <i data-lucide="check-circle-2"></i>
+      </div>
+      <h2>Reservation Requested!</h2>
+      <p id="reservation-modal-details">
+        Your table booking request has been successfully submitted. We will contact you shortly to confirm.
+      </p>
+      <button class="btn btn-primary" id="close-modal-btn">Fantastic!</button>
+    </div>
+  </div>
+
+  <!-- Footer -->
+  <footer class="site-footer">
+    <div class="container footer-grid">
+      <div class="footer-brand">
+        <a href="#" class="logo">
+          <span class="logo-accent">Kodikura</span>
+          <span class="logo-sub">Pappuchaaru</span>
+        </a>
+        <p class="brand-desc">
+          Bringing you the rich, culinary history of Andhra Pradesh with premium local hospitality.
+        </p>
+        <div class="social-links">
+          <a href="#" aria-label="Facebook"><i data-lucide="facebook"></i></a>
+          <a href="#" aria-label="Instagram"><i data-lucide="instagram"></i></a>
+          <a href="#" aria-label="Twitter"><i data-lucide="twitter"></i></a>
+        </div>
+      </div>
+      
+      <div class="footer-links">
+        <h3>Quick Links</h3>
+        <ul>
+          <li><a href="#about">Our Story</a></li>
+          <li><a href="#menu">Traditional Menu</a></li>
+          <li><a href="#specials">Today's Specials</a></li>
+          <li><a href="#reservations">Book a Table</a></li>
+        </ul>
+      </div>
+      
+      <div class="footer-hours">
+        <h3>Operating Hours</h3>
+        <p>Open daily for lunch and early dinner:</p>
+        <div class="footer-hours-grid">
+          <span>Monday - Sunday</span>
+          <span>12:00 PM - 04:30 PM</span>
+        </div>
+      </div>
+    </div>
+    
+    <div class="footer-bottom">
+      <div class="container footer-bottom-container">
+        <p>&copy; 2026 Kodikura Pappuchaaru Restaurant. All rights reserved.</p>
+        <p>NH 16 Service Road, Tadepalle, Vijayawada.</p>
+      </div>
+    </div>
+  </footer>
+
+  <!-- Custom Scripts -->
+  <script src="app.js"></script>
+</body>
+</html>
